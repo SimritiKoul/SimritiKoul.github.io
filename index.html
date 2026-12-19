@@ -64,6 +64,25 @@ nav.links a:hover{color:var(--amber);border-color:var(--amber)}
 .kpi .foot{font:12px var(--mono);color:var(--muted);margin-top:8px}
 .kpi.flash .val{color:var(--amber)}
 
+
+/* recognition */
+.iwchip{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:6px;padding:4px 12px 4px 4px;background:var(--panel);text-decoration:none}
+.iwchip img{width:34px;height:34px;border-radius:50%}
+.iwchip b{display:block;font:600 12px var(--mono);color:#d65aa6}
+.iwchip span{font:11px var(--mono);color:var(--muted)}
+.recog{display:grid;grid-template-columns:150px 1fr 230px;gap:22px;padding:18px 16px;align-items:center}
+.recog .seal{width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 1px var(--line2),0 0 28px rgba(214,90,166,.25)}
+.recog .card{width:230px;border-radius:6px;border:1px solid var(--line)}
+.recog h3{margin:0 0 4px;font-size:16px}
+.recog .who{font:12px var(--mono);color:#d65aa6;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.recog ul{margin:8px 0 12px;padding-left:18px;color:var(--text)}
+.recog li{margin:3px 0}
+.recog li b{color:var(--amber);font-weight:600}
+.recog .links a{font:500 12px var(--mono);border:1px solid var(--line2);border-radius:4px;padding:5px 10px;margin-right:6px;text-decoration:none;display:inline-block;margin-top:4px}
+.recog .links a:hover{border-color:var(--amber);color:var(--amber)}
+@media (max-width:1000px){.recog{grid-template-columns:120px 1fr}.recog .seal{width:120px;height:120px}.recog .card{display:none}}
+@media (max-width:1300px){.iwchip span{display:none}}
+
 /* main grid */
 .main{display:grid;grid-template-columns:1fr 340px;gap:10px;margin-top:10px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
@@ -221,6 +240,7 @@ footer{margin:24px 0 30px;color:var(--faint);font:12px var(--mono);display:flex;
     </div>
     <div class="spacer"></div>
     <div class="posture">Career status <span class="badge">Teaching · Fall 2026</span></div>
+    <a class="iwchip" href="#recognition" title="Recognized by Influential Women"><img src="images/iw-badge.png" alt="Influential Women Verified badge"><div><b>Influential Women</b><span>Verified · Recognized 2026</span></div></a>
     <div class="statcard"><div class="label" style="font-size:10px">Publications</div><b>9</b> <span>incl. 1 book</span></div>
     <button class="iconbtn" id="theme" title="Toggle light / dark" aria-label="Toggle light or dark theme">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -235,6 +255,7 @@ footer{margin:24px 0 30px;color:var(--faint);font:12px var(--mono);display:flex;
     <span style="flex:1"></span>
     <nav class="links">
       <a href="#about">About</a>
+      <a href="#recognition">Recognition</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
@@ -283,6 +304,27 @@ footer{margin:24px 0 30px;color:var(--faint);font:12px var(--mono);display:flex;
         <p>I'm the author of <a href="https://a.co/d/0iMoTpg5" target="_blank" rel="noopener"><i>Console &amp; Combat: A Practical Introduction to Cybersecurity for Beginners</i></a>, which is the basis for the new Practical Cybersecurity course I'm building for Spring 2027.</p>
         <p class="m">Interests: cryptography · secure software development · cyber attacks via social media · digital forensics<br>Contact: <a href="mailto:simriti.koul@yahoo.com">simriti.koul@yahoo.com</a> · <a href="https://www.linkedin.com/in/simritikoul-sk/" target="_blank" rel="noopener">LinkedIn</a></p>
       </div>
+    </div>
+  </section>
+
+  <section class="blk panel" id="recognition">
+    <div class="phead"><h2>Recognition</h2><span class="label">Influential Women · Verified</span></div>
+    <div class="recog">
+      <a href="https://influentialwomen.com/connect/simriti-koul" target="_blank" rel="noopener"><img class="seal" src="images/iw-badge.png" alt="Influential Women Verified badge"></a>
+      <div>
+        <div class="who">Influential Women recognizes Simriti Koul</div>
+        <h3>Featured in "Ten Minutes with Simriti"</h3>
+        <p style="margin:0;color:var(--muted)">Influential Women, which amplifies the achievements of women who lead, innovate and inspire, recognized me as an Information Technology &amp; Cybersecurity Program Lecturer at Utah State University Eastern and featured me in an interview.</p>
+        <ul>
+          <li><b>Foundation:</b> my father taught me consistency and resilience, and supportive supervisors gave me the confidence to grow.</li>
+          <li><b>Best advice:</b> never stop learning, and treat every challenge as a chance to learn.</li>
+          <li><b>To young women in tech:</b> ask for help without hesitation, and never let gender limit your ambitions.</li>
+          <li><b>Our field's challenge:</b> AI-driven threats are outpacing entry-level readiness; hands-on learning in Python, cloud and digital forensics makes graduates day-one ready.</li>
+          <li><b>Values:</b> sincerity, accountability and trust.</li>
+        </ul>
+        <div class="links"><a href="https://influentialwomen.com/connect/simriti-koul" target="_blank" rel="noopener">Read the interview ↗</a><a href="https://www.linkedin.com/posts/simritikoul-sk_cybersecurity-womenintech-womenincybersecurity-ugcPost-7533226789930876928-opNb/" target="_blank" rel="noopener">LinkedIn post ↗</a></div>
+      </div>
+      <img class="card" src="images/iw-recognition.jpg" alt="Influential Women recognizes Simriti Koul, Information Technology and Cybersecurity Program Lecturer, Utah State University Eastern">
     </div>
   </section>
 
